@@ -52,7 +52,7 @@ Browser ──GET /{shortCode}──▶ FastAPI ──302 redirect──▶ Orig
 ##  Live Demo
 
 - **Frontend:** [url-shortener-frontend-bj3b.onrender.com](https://url-shortener-frontend-bj3b.onrender.com)
-- **Backend API docs:** [url-shortener-backend-1042.onrender.com/docs](https://url-shortener-backend-1042.onrender.com/docs)
+- **Backend:** [url-shortener-backend-1042.onrender.com/docs](https://url-shortener-backend-1042.onrender.com/docs)
 
 > ⚠️ Note: Both the frontend and backend are deployed on Render's free tier. The backend spins down after periods of inactivity, so the **first request may take 20–30 seconds** to wake it up — subsequent requests are fast.
 
@@ -100,6 +100,12 @@ Frontend runs at `http://localhost:5173`
 - Expiring/time-limited links
 - Rate limiting with Redis
 - User accounts to manage personal links
+
+---
+
+📄 License
+
+This project is licensed under the MIT License.
 
 ---
 
